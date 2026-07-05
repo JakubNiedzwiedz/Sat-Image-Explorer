@@ -1,0 +1,80 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Google Earth Engine / auth / credentials
+*.json
+credentials.json
+service-account.json
+private-key.json
+*.pem
+*.key
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Jupyter / notebooks
+.ipynb_checkpoints/
+
+# IDE / editors
+.vscode/
+.idea/
+*.code-workspace
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Cache
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+
+# Local outputs / exports
+outputs/
+exports/
+data/
+tmp/
+temp/
+
+# Downloaded or generated geospatial files
+*.tif
+*.tiff
+*.vrt
+*.gpkg
+*.geojson
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.zip
+
+# Generated JavaScript exports from app
+gee_scene_*.js
